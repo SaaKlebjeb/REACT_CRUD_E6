@@ -14,3 +14,5 @@ Currently, two official plugins are available:
     "react-dom": "^18.3.1",
     "react-router-dom": "^7.11.0",
     "tailwindcss": "^4.1.18"
+
+    *** it just more tips in case that it is not works as well as or appears any errors because it maybe caused by this issue.

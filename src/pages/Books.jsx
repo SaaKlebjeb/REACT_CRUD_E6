@@ -86,6 +86,13 @@ const Books = () => {
     }
   };
 
+  const handleStatusChange = (book) => {
+    // Toggle status locally and open the form for quick edit
+    const newStatus = book.status === 'available' ? 'borrowed' : 'available';
+    setEditingBook({ ...book, status: newStatus });
+    setShowForm(true);
+  };
+
   const handleFormClose = () => {
     setShowForm(false);
     setEditingBook(null);
@@ -221,6 +228,7 @@ const Books = () => {
               books={filteredBooks}
               onEditBook={handleEditBook}
               onDeleteBook={handleDeleteBook}
+              onStatusChange={handleStatusChange}
             />
           )}
         </Card.Body>
